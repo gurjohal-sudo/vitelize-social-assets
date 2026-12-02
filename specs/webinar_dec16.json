@@ -1,0 +1,267 @@
+[
+ {
+  "id": "wb01_lineup",
+  "program": "glp1",
+  "tag": "LIVE SESSION",
+  "eyebrow": "DECEMBER 16, FOR GYM OWNERS",
+  "headline": "The clinic inside the gym. [[Meet the people running it.]]",
+  "lineup": true,
+  "layout": "framed",
+  "theme": "light",
+  "band": "dark"
+ },
+ {
+  "id": "wb02_craig",
+  "program": "glp1",
+  "tag": "MEDICAL DIRECTOR",
+  "eyebrow": "THE CLINICAL SIDE",
+  "headline": "Who screens, prescribes and [[keeps the record.]]",
+  "people": [
+   {
+    "photo": "team-craig.jpg",
+    "name": "Dr. Micah Craig, MD",
+    "role": "Medical Director",
+    "points": [
+     "The therapies available",
+     "Physician oversight",
+     "Intake and the virtual consult",
+     "How medication reaches the patient"
+    ]
+   }
+  ],
+  "layout": "framed",
+  "theme": "grey",
+  "band": "dark"
+ },
+ {
+  "id": "wb03_jon",
+  "program": "glp1",
+  "tag": "CORE PROGRESSION",
+  "eyebrow": "THE GYM OPERATOR'S VIEW",
+  "headline": "Why these therapies [[belong in the gym.]]",
+  "people": [
+   {
+    "photo": "team-cerf.jpg",
+    "name": "Jon Cerf",
+    "role": "Founder, Core Progression",
+    "points": [
+     "Why Core partnered",
+     "The demand on the floor",
+     "The missed revenue",
+     "The growth engine gyms are leaving behind"
+    ]
+   }
+  ],
+  "layout": "framed",
+  "theme": "light",
+  "band": "dark"
+ },
+ {
+  "id": "wb04_gap",
+  "program": "glp1",
+  "tag": "THE GAP",
+  "eyebrow": "WHO OWNS THE MEMBER RELATIONSHIP",
+  "headline": "Online providers have an app. [[You have the floor.]]",
+  "columns": [
+   {
+    "title": "ONLINE-ONLY CARE",
+    "items": [
+     "Remote check-ins",
+     "App messaging",
+     "No local coach"
+    ],
+    "mark": "cross"
+   },
+   {
+    "title": "GYM-BASED CARE",
+    "items": [
+     "In-person coaching",
+     "Resistance training on site",
+     "A relationship already built"
+    ],
+    "mark": "check"
+   }
+  ],
+  "layout": "splittop",
+  "theme": "grey",
+  "band": "orange"
+ },
+ {
+  "id": "wb05_agenda",
+  "program": "glp1",
+  "tag": "WHAT YOU'LL LEARN",
+  "eyebrow": "60 MINUTES, LIVE Q&A",
+  "headline": "Four things you will [[take away.]]",
+  "tiles": [
+   "The clinical model",
+   "Physician oversight",
+   "Why it belongs in the gym",
+   "The partnership process"
+  ],
+  "layout": "splittop",
+  "theme": "light",
+  "band": "dark"
+ },
+ {
+  "id": "wb06_elena",
+  "program": "glp1",
+  "tag": "THE PROCESS",
+  "eyebrow": "HOSTED BY ELENA CISNEROS",
+  "headline": "From first call to [[first patient.]]",
+  "tiles": [
+   "What we need from you",
+   "What we handle",
+   "How patients flow",
+   "Your questions, answered"
+  ],
+  "layout": "splitside",
+  "theme": "grey",
+  "band": "orange"
+ },
+ {
+  "id": "wb07_poll",
+  "program": "glp1",
+  "tag": "QUESTION FOR GYM OWNERS",
+  "eyebrow": "TELL US IN THE COMMENTS",
+  "headline": "How often do members ask you about [[metabolic health?]]",
+  "tiles": [
+   "Once a month",
+   "Once a week",
+   "Almost daily",
+   "Not yet"
+  ],
+  "layout": "splittop",
+  "theme": "light",
+  "band": "dark"
+ },
+ {
+  "id": "wb08_who",
+  "program": "glp1",
+  "tag": "WHO SHOULD ATTEND",
+  "eyebrow": "THIS SESSION IS FOR",
+  "headline": "People who already have [[the trust.]]",
+  "tiles": [
+   "Gym owners",
+   "Studio owners",
+   "Personal trainers",
+   "Physios and wellness clinics"
+  ],
+  "layout": "splitside",
+  "theme": "grey",
+  "band": "dark"
+ },
+ {
+  "id": "wb09_7days",
+  "program": "glp1",
+  "tag": "ONE WEEK TO GO",
+  "eyebrow": "LIVE SESSION FOR GYM OWNERS",
+  "headline": "One week. [[Three speakers.]] One question: who owns this growth?",
+  "stat": {
+   "value": "7 DAYS",
+   "label": "until the live session on Wednesday, December 16",
+   "source": "Dr. Micah Craig, Jon Cerf, Elena Cisneros and Alexis Nixon"
+  },
+  "layout": "fullbleed",
+  "theme": "ink",
+  "band": "tone_ink"
+ },
+ {
+  "id": "wb10_clinic",
+  "program": "glp1",
+  "tag": "WHO IS THE CLINIC",
+  "eyebrow": "A QUESTION TO ASK EVERY PARTNER",
+  "headline": "Before you add a program, ask: [[who is the clinic?]]",
+  "columns": [
+   {
+    "title": "YOUR GYM",
+    "items": [
+     "Trains members",
+     "Coaches and encourages",
+     "Keeps the floor"
+    ],
+    "mark": "check"
+   },
+   {
+    "title": "VITELIZE CLINICIANS",
+    "items": [
+     "Screen",
+     "Prescribe",
+     "Monitor",
+     "Keep the record"
+    ],
+    "mark": "check"
+   }
+  ],
+  "layout": "splittop",
+  "theme": "light",
+  "band": "orange"
+ },
+ {
+  "id": "wb11_4days",
+  "program": "glp1",
+  "tag": "FOUR DAYS TO GO",
+  "eyebrow": "LIVE SESSION FOR GYM OWNERS",
+  "headline": "The question operators ask most: [[what happens to our members?]]",
+  "stat": {
+   "value": "4 DAYS",
+   "label": "Dr. Craig covers the clinical pathway. Jon covers why it belongs in the gym.",
+   "source": "Wednesday, December 16"
+  },
+  "layout": "fullbleed",
+  "theme": "teal",
+  "band": "tone_teal"
+ },
+ {
+  "id": "wb12_question",
+  "program": "glp1",
+  "tag": "BRING A QUESTION",
+  "eyebrow": "THREE DAYS TO GO",
+  "headline": "Bring one question. [[We answer it live.]]",
+  "tiles": [
+   "The clinical side",
+   "The operations side",
+   "What your trainers need",
+   "The partnership process"
+  ],
+  "layout": "splitside",
+  "theme": "grey",
+  "band": "orange"
+ },
+ {
+  "id": "wb13_tag",
+  "program": "glp1",
+  "tag": "SHARE THIS",
+  "eyebrow": "KNOW A GYM OWNER?",
+  "headline": "Tag the operator whose [[clients keep asking.]]",
+  "body": "Live session on Wednesday, December 16 with our Medical Director and a partner gym founder.",
+  "layout": "fullbleed",
+  "theme": "ink",
+  "band": "tone_ink"
+ },
+ {
+  "id": "wb14_tomorrow",
+  "program": "glp1",
+  "tag": "TOMORROW",
+  "eyebrow": "LIVE SESSION FOR GYM OWNERS",
+  "headline": "The gym keeps the floor. [[We carry the medicine.]]",
+  "stat": {
+   "value": "TOMORROW",
+   "label": "3:30 pm Mountain, 2:30 pm Pacific",
+   "source": "Register through the link in the comments"
+  },
+  "layout": "fullbleed",
+  "theme": "ink",
+  "band": "tone_ink"
+ },
+ {
+  "id": "wb15_today",
+  "program": "glp1",
+  "tag": "TODAY",
+  "eyebrow": "STARTS THIS AFTERNOON",
+  "headline": "Today at 3:30 pm MT. [[See you there.]]",
+  "lineup": true,
+  "layout": "framed",
+  "theme": "light",
+  "band": "dark"
+ }
+]
