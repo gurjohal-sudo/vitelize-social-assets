@@ -1,0 +1,208 @@
+[
+ {
+  "id": "p01_stat",
+  "layout": "stat",
+  "days": 14,
+  "eyebrow": "Your members' next purchase",
+  "big": "3 in 10",
+  "headline": "buy from a research website. 1&nbsp;in&nbsp;7 buy from a stranger on social.",
+  "sub": "Your members are already looking. The only question is who they buy from.",
+  "source": "Source: Sunlight.com consumer survey, May 2026, as reported by eMarketer.",
+  "nfs": 330,
+  "fs": 66
+ },
+ {
+  "id": "p02_craig",
+  "layout": "portrait",
+  "days": 14,
+  "eyebrow": "Live session, Dec 16",
+  "name": "Dr. Micah Craig, MD &middot; Medical Director",
+  "img": "craig_portrait.png",
+  "headline": "A short list. <em>On purpose.</em>",
+  "sub": "Why our formulary is deliberately limited, and who prescribes and monitors every patient."
+ },
+ {
+  "id": "p03_jon",
+  "layout": "portrait",
+  "days": 13,
+  "eyebrow": "Live session, Dec 16",
+  "name": "Jon Cerf &middot; Founder, Core Progression",
+  "img": "jon.jpg",
+  "pos": "center 15%",
+  "core": true,
+  "headline": "Every member sent to an app is <em>revenue you never see.</em>",
+  "sub": "A gym founder on why this belongs in the gym, and the growth engine most gyms are leaving behind.",
+  "fs": 72
+ },
+ {
+  "id": "p04_floor",
+  "layout": "photo",
+  "days": 12,
+  "eyebrow": "The gap",
+  "photo": "coaching-15.jpg",
+  "headline": "They have an app. <em>You have the floor.</em>",
+  "sub": "In person coaching and resistance training are the part online providers cannot ship."
+ },
+ {
+  "id": "p05_agenda",
+  "layout": "steps",
+  "days": 11,
+  "eyebrow": "What you leave with",
+  "headline": "Four things. <em>Sixty minutes.</em>",
+  "steps": [
+   [
+    "01",
+    "The program and its limited formulary",
+    ""
+   ],
+   [
+    "02",
+    "Physician oversight, intake and delivery",
+    ""
+   ],
+   [
+    "03",
+    "Why it belongs in the gym",
+    "The revenue and the growth engine"
+   ],
+   [
+    "04",
+    "How a partnership starts",
+    ""
+   ]
+  ],
+  "fs": 96
+ },
+ {
+  "id": "p06_elena",
+  "layout": "steps",
+  "days": 10,
+  "eyebrow": "Hosted by Elena Cisneros",
+  "headline": "First call to <em>first patient.</em>",
+  "steps": [
+   [
+    "01",
+    "Apply online",
+    "A short application, then a partner call"
+   ],
+   [
+    "02",
+    "Launch with the partner kit",
+    "Front desk one pager, member FAQ, email templates"
+   ],
+   [
+    "03",
+    "Your first patient",
+    "Clinical care handled by Vitelize clinicians"
+   ]
+  ],
+  "fs": 96
+ },
+ {
+  "id": "p07_poll",
+  "layout": "poll",
+  "days": 9,
+  "eyebrow": "Gym owners, answer below",
+  "headline": "How many members asked you about this in the last 30 days?",
+  "opts": [
+   [
+    "A",
+    "0 to 2"
+   ],
+   [
+    "B",
+    "3 to 10"
+   ],
+   [
+    "C",
+    "More than 10"
+   ],
+   [
+    "D",
+    "I lost count"
+   ]
+  ],
+  "fs": 92
+ },
+ {
+  "id": "p08_trust",
+  "layout": "photo",
+  "days": 8,
+  "eyebrow": "Who this is for",
+  "photo": "coaching-12.jpg",
+  "headline": "The people members <em>already trust.</em>",
+  "sub": "Gym owners, studio owners, personal trainers, physios and wellness clinics."
+ },
+ {
+  "id": "p09_7",
+  "layout": "stat",
+  "days": 7,
+  "eyebrow": "One week to go",
+  "big": "7 days",
+  "nfs": 320,
+  "headline": "Four people. One hour. <em>Your questions.</em>",
+  "sub": "Dr. Micah Craig, Jon Cerf, Elena Cisneros and Alexis Nixon. Live, Wednesday December 16.",
+  "fs": 76
+ },
+ {
+  "id": "p10_license",
+  "layout": "photo",
+  "days": 6,
+  "eyebrow": "Before you add anything to your gym",
+  "photo": "clinician-28.jpg",
+  "headline": "Whose license is <em>on the line?</em>",
+  "sub": "Not yours. Licensed physicians prescribe and monitor. Your team trains and coaches.",
+  "fs": 128
+ },
+ {
+  "id": "p11_4",
+  "layout": "stat",
+  "days": 4,
+  "eyebrow": "Four days to go",
+  "big": "4 days",
+  "nfs": 320,
+  "headline": "Bring the question you'd ask <em>before saying yes.</em>",
+  "sub": "Dr. Craig takes the clinical ones. Jon takes the operator ones.",
+  "fs": 76
+ },
+ {
+  "id": "p12_q",
+  "layout": "photo",
+  "days": 3,
+  "eyebrow": "Three days to go",
+  "photo": "strength-44.jpg",
+  "headline": "Bring your hardest question. <em>We answer it live.</em>",
+  "sub": "The clinical side, the operations side, what your trainers need.",
+  "fs": 104
+ },
+ {
+  "id": "p13_tag",
+  "layout": "photo",
+  "days": 2,
+  "eyebrow": "Know a gym owner?",
+  "photo": "energy-53.jpg",
+  "headline": "Tag the one who keeps <em>getting asked.</em>",
+  "sub": "Live session for gym and studio owners, Wednesday December 16.",
+  "fs": 112
+ },
+ {
+  "id": "p14_tmrw",
+  "layout": "photo",
+  "days": 1,
+  "eyebrow": "Tomorrow",
+  "photo": "gym-13.jpg",
+  "headline": "The gym keeps the floor. <em>We carry the medicine.</em>",
+  "sub": "3:30 pm Mountain. 2:30 pm Pacific. Register through the link in the comments.",
+  "fs": 112
+ },
+ {
+  "id": "p15_today",
+  "layout": "photo",
+  "days": 0,
+  "eyebrow": "Today",
+  "photo": "gym-19.jpg",
+  "headline": "Today, 3:30 pm MT. <em>Last call.</em>",
+  "sub": "Dr. Micah Craig, Jon Cerf, Elena Cisneros and Alexis Nixon. Register through the link in the comments.",
+  "fs": 120
+ }
+]
