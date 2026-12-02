@@ -194,12 +194,12 @@ def build(which,mode):
     cmd=["ffmpeg","-v","error","-y","-i",src,"-f","rawvideo","-pix_fmt","rgba","-s",f"{W}x{H}","-r",str(fps),"-i","-","-i",T+"music/athletic_percussive.flac",
          "-filter_complex",vf+f";[v]format=rgba[vv];[1:v]format=rgba[ov];[ov][vv]overlay={vx}:{vy}:shortest=0[tmp];"
          f"[tmp]null[outv];[0:a]volume=1.0[va];[2:a]volume=0.10,atrim=0:{dur},afade=t=in:d=0.5,afade=t=out:st={dur-1.2}:d=1.2[ma];[va][ma]amix=inputs=2:duration=first:normalize=0[a]",
-         "-map","[outv]","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-t",f"{dur}",f"/home/claude/webinar/build/{which}_{mode}.mp4"]
+         "-map","[outv]","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-t",f"{dur}",f"/home/claude/webinar/build/{which}_{mode}_nm.mp4"]
     # overlay order: ov (bg) under video? we need bg below video: base=bg frames(stdin), top=video; fix order above: [ov][vv] overlay puts vv over ov. but we then need cards over video -> second pass via drawing into stdin frames isn't possible. so draw cards on stdin too, with video hole transparent? Instead composite everything in PIL except video, video placed beneath stdin layer with transparent hole.
     cmd=["ffmpeg","-v","error","-y","-i",src,"-f","rawvideo","-pix_fmt","rgba","-s",f"{W}x{H}","-r",str(fps),"-i","-","-i",T+"music/athletic_percussive.flac",
          "-filter_complex",f"color=c=0x131313:s={W}x{H}:r={fps}[base];"+vf+f";[base][v]overlay={vx}:{vy}[bv];[1:v]format=rgba[ov];[bv][ov]overlay=0:0:format=auto[outv];"
-         f"[2:a]volume=0.10,atrim=0:{dur},afade=t=in:d=0.5,afade=t=out:st={dur-1.2}:d=1.2[ma];[0:a][ma]amix=inputs=2:duration=first:normalize=0[a]",
-         "-map","[outv]","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-t",f"{dur}",f"/home/claude/webinar/build/{which}_{mode}.mp4"]
+         "[0:a]anull[a]",
+         "-map","[outv]","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-t",f"{dur}",f"/home/claude/webinar/build/{which}_{mode}_nm.mp4"]
     pr=subprocess.Popen(cmd,stdin=subprocess.PIPE)
     # static layer: bg with hole
     static=bg.copy()
