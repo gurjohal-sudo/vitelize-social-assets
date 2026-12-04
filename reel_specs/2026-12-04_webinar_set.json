@@ -1,0 +1,412 @@
+[
+ {
+  "id": "2026-12-04_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "downtempo",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "MYTH",
+    "headline": "Online providers have [[won metabolic health.]]",
+    "hold": 4.0
+   },
+   {
+    "type": "list",
+    "title": "They have an app. Gyms have:",
+    "items": [
+     "In person coaching",
+     "Resistance training",
+     "A relationship that already exists"
+    ],
+    "mark": "check",
+    "hold": 5.5
+   },
+   {
+    "type": "hook",
+    "eyebrow": "DECEMBER 16",
+    "headline": "That advantage becomes [[a new revenue stream.]]",
+    "hold": 4.5
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "athletic",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "FOR GYM OWNERS",
+    "headline": "Four things you leave the December 16 session with.",
+    "hold": 4.0
+   },
+   {
+    "type": "list",
+    "title": "You will see:",
+    "items": [
+     "The program and its limited formulary",
+     "Physician oversight and delivery",
+     "Why it belongs in the gym",
+     "How a partnership starts"
+    ],
+    "mark": "check",
+    "hold": 6.5
+   },
+   {
+    "type": "hook",
+    "eyebrow": "60 MINUTES",
+    "headline": "Live [[Q&A.]]",
+    "hold": 3.0
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "downtempo",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "FOR GYM OWNERS",
+    "headline": "What happens between yes and [[your first patient?]]",
+    "hold": 4.0
+   },
+   {
+    "type": "list",
+    "title": "Elena Cisneros walks through it:",
+    "items": [
+     "Apply online",
+     "Launch with the partner kit",
+     "Your first patient"
+    ],
+    "mark": "check",
+    "hold": 5.5
+   },
+   {
+    "type": "hook",
+    "eyebrow": "LIVE DECEMBER 16",
+    "headline": "Bring your [[operational questions.]]",
+    "hold": 3.5
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "athletic",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "GYM OWNERS",
+    "headline": "How many members asked you about metabolic health [[in the last 30 days?]]",
+    "hold": 4.5
+   },
+   {
+    "type": "list",
+    "title": "Answer below:",
+    "items": [
+     "0 to 2",
+     "3 to 10",
+     "More than 10",
+     "I lost count"
+    ],
+    "mark": "check",
+    "hold": 5.0
+   },
+   {
+    "type": "hook",
+    "eyebrow": "DECEMBER 16",
+    "headline": "Physician-led care [[without becoming the clinic.]]",
+    "hold": 4.0
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "downtempo",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "GYM OWNERS",
+    "headline": "A member asked you about metabolic health last week. [[What did you say?]]",
+    "hold": 4.5
+   },
+   {
+    "type": "hook",
+    "eyebrow": "FOR MOST OWNERS",
+    "headline": "It ends at [[talk to your doctor.]]",
+    "hold": 3.5
+   },
+   {
+    "type": "list",
+    "title": "On December 16, these can answer with physician-led care:",
+    "items": [
+     "Gyms",
+     "Studios and trainers",
+     "Physios and wellness clinics"
+    ],
+    "mark": "check",
+    "hold": 5.0
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "athletic",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "ONE WEEK TO GO",
+    "headline": "Our live session for [[gym owners.]]",
+    "hold": 3.5
+   },
+   {
+    "type": "list",
+    "title": "Who is speaking:",
+    "items": [
+     "Dr. Micah Craig: clinical",
+     "Jon Cerf: why it belongs in the gym",
+     "Elena and Alexis: getting started"
+    ],
+    "mark": "check",
+    "hold": 6.0
+   },
+   {
+    "type": "hook",
+    "eyebrow": "WEDNESDAY, DECEMBER 16",
+    "headline": "3:30 pm MT. [[2:30 pm PT.]]",
+    "hold": 3.5
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "downtempo",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "BEFORE YOU ADD ANYTHING MEDICAL",
+    "headline": "Ask one question: [[whose license is on the line?]]",
+    "hold": 4.5
+   },
+   {
+    "type": "hook",
+    "eyebrow": "OUR ANSWER",
+    "headline": "We built Vitelize so it is [[not yours.]]",
+    "hold": 3.5
+   },
+   {
+    "type": "list",
+    "title": "Under Dr. Micah Craig, licensed physicians:",
+    "items": [
+     "Prescribe",
+     "Monitor"
+    ],
+    "mark": "check",
+    "hold": 4.5
+   },
+   {
+    "type": "hook",
+    "eyebrow": "YOUR TEAM",
+    "headline": "[[Trains and coaches.]]",
+    "hold": 3.0
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "athletic",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "FOUR DAYS TO GO",
+    "headline": "Bring the question you would ask [[before saying yes.]]",
+    "hold": 4.5
+   },
+   {
+    "type": "list",
+    "title": "Who takes it:",
+    "items": [
+     "Dr. Craig: the clinical ones",
+     "Jon Cerf: the operator ones",
+     "Elena and Alexis: how to get started"
+    ],
+    "mark": "check",
+    "hold": 6.0
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "downtempo",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "THREE DAYS TO GO",
+    "headline": "Bring your [[hardest question.]]",
+    "hold": 3.5
+   },
+   {
+    "type": "list",
+    "title": "We answer it live:",
+    "items": [
+     "The clinical side",
+     "The operations side",
+     "What your trainers would need"
+    ],
+    "mark": "check",
+    "hold": 6.0
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "athletic",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "GYM OWNERS, STUDIOS, PHYSIOS",
+    "headline": "Know an owner whose members keep asking about metabolic health? [[Tag them below.]]",
+    "hold": 5.0
+   },
+   {
+    "type": "hook",
+    "eyebrow": "LIVE SESSION DEC 16",
+    "headline": "The people already getting asked are [[the ones who should be in the room.]]",
+    "hold": 5.0
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "downtempo",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "TOMORROW",
+    "headline": "Our live session for [[gym owners.]]",
+    "hold": 3.5
+   },
+   {
+    "type": "hook",
+    "eyebrow": "THE MODEL",
+    "headline": "The gym keeps the floor. Vitelize [[carries the medicine.]]",
+    "hold": 4.5
+   },
+   {
+    "type": "list",
+    "title": "Live:",
+    "items": [
+     "Dr. Micah Craig, MD",
+     "Jon Cerf of Core Progression",
+     "Elena Cisneros and Alexis Nixon"
+    ],
+    "mark": "check",
+    "hold": 5.5
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16_webinar",
+  "program": "both",
+  "music": true,
+  "music_style": "athletic",
+  "scenes": [
+   {
+    "type": "hook",
+    "eyebrow": "TODAY AT 3:30 PM MT",
+    "headline": "Our live session for [[gym owners.]]",
+    "hold": 4.0
+   },
+   {
+    "type": "list",
+    "title": "Who is speaking:",
+    "items": [
+     "Dr. Micah Craig, MD: the clinical model",
+     "Jon Cerf: why it belongs in the gym",
+     "Elena and Alexis: how a partnership starts"
+    ],
+    "mark": "check",
+    "hold": 6.0
+   },
+   {
+    "type": "cta",
+    "variant": "webinar",
+    "hold": 5.0
+   }
+  ]
+ }
+]
