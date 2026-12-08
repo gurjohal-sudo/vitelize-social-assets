@@ -1,0 +1,77 @@
+[
+ {
+  "type": "cover",
+  "headline": "The scale can't see [[muscle.]]",
+  "body": "Why body composition belongs in every GLP&#8209;1 care plan.",
+  "photo": "physio-45.jpg"
+ },
+ {
+  "type": "point",
+  "headline": "BMI misses [[half the cases.]]",
+  "body": "Across 31,968 patients, standard BMI cutoffs failed to identify half of the people who had excess body fat.",
+  "source": "Okorodudu et al., Int J Obes 2010"
+ },
+ {
+  "type": "point",
+  "headline": "Experts now say [[measure it.]]",
+  "body": "A 58-member Lancet commission advises using BMI for screening only, and confirming excess fat by direct measurement or a waist-based criterion.",
+  "source": "Rubino et al., Lancet Diabetes Endocrinol 2025"
+ },
+ {
+  "type": "point",
+  "headline": "Weight lost isn't [[all fat.]]",
+  "body": "In a network meta-analysis of 22 randomized trials, lean mass made up about 25% of the total weight lost on GLP-1 therapy.",
+  "source": "Karakasis et al., Metabolism 2025"
+ },
+ {
+  "type": "point",
+  "headline": "And the range [[is wide.]]",
+  "body": "Depending on the trial, lean mass has made up 15% or less, or as much as 60%, of total weight lost.",
+  "source": "Neeland et al., Diabetes Obes Metab 2024"
+ },
+ {
+  "type": "point",
+  "headline": "Lean mass isn't [[only muscle.]]",
+  "body": "It also counts organs, bone and fluid. Reviewers call for measuring muscle mass alongside strength and function, not weight alone.",
+  "source": "Neeland et al., Diabetes Obes Metab 2024"
+ },
+ {
+  "type": "person",
+  "eyebrow": "OUR MEDICAL DIRECTOR",
+  "name": "Dr. Micah Craig",
+  "role": "MD, board certified in Internal Medicine, Master's in Biochemistry",
+  "points": [
+   "Sets prescribing standards for every partner location",
+   "Owns the lab schedule and monitoring protocols"
+  ],
+  "photo": "team-craig.jpg"
+ },
+ {
+  "type": "bullets",
+  "headline": "How we track [[what matters.]]",
+  "items": [
+   "Body composition logged and shared with each patient",
+   "MD consults at enrolment, six months and as required",
+   "Metabolic panel at each MD consult",
+   "Meal plan reviewed monthly, protein supply included",
+   "Coached resistance training toward 150 minutes a week"
+  ]
+ },
+ {
+  "type": "recap",
+  "items": [
+   "BMI misses half of excess body fat.",
+   "Experts advise confirming it by measurement.",
+   "Part of weight lost on therapy is lean mass.",
+   "How much varies widely between patients.",
+   "Tracking composition makes that visible."
+  ]
+ },
+ {
+  "type": "cta",
+  "headline": "Run a gym or a [[multi-site network?]]",
+  "body": "Book a 15-minute partner call:<br><b>vitelizehealth.com/partners/glp1-training</b>",
+  "note": "For studios and clinics, ask about our physician-set Peptide Program.",
+  "sources": "Sources: Okorodudu et al., Int J Obes 2010;34:791-799. Rubino et al., Lancet Diabetes Endocrinol 2025;13:221-262. Karakasis et al., Metabolism 2025;164:156113. Neeland et al., Diabetes Obes Metab 2024;26 Suppl 4:16-27. All therapy is prescribed by licensed clinicians only where clinically appropriate. Available in eligible U.S. states."
+ }
+]
