@@ -82,6 +82,15 @@ def html(d):
         st="".join(f'<div class="step"><small>{n}</small><div>{t}{("<p>"+s+"</p>") if s else ""}</div></div>' for n,t,s in d["steps"])
         body=f'''<div class="grain"></div><div class="top"><img src="file://{HERE}/logo-white.png"><div class="eyebrow">{d["eyebrow"]}</div></div>
         <div class="main" style="top:190px"><h1 style="font-size:{d.get("fs",100)}px;margin-bottom:46px">{d["headline"]}</h1>{st}</div>{foot(d)}'''
+    elif L=="compare":
+        left="".join(f'<li>{x}</li>' for x in d["left"]); right="".join(f'<li>{x}</li>' for x in d["right"])
+        body=f'''<div class="grain"></div><div class="top"><img src="file://{HERE}/logo-white.png"><div class="eyebrow">{d["eyebrow"]}</div></div>
+        <style>.cmp{{display:flex;gap:28px;margin-top:44px}}.col{{flex:1;border-radius:18px;padding:34px 32px}}.col h3{{font-weight:800;font-size:30px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:22px}}
+        .col ul{{list-style:none}}.col li{{font-weight:600;font-size:29px;line-height:1.25;padding:13px 0;border-top:1px solid rgba(255,255,255,.14)}}
+        .l{{background:rgba(255,255,255,.05)}}.l h3{{color:rgba(255,255,255,.6)}}.l li{{color:rgba(255,255,255,.5);text-decoration:line-through;text-decoration-color:#F16422;text-decoration-thickness:3px}}
+        .r{{background:rgba(79,195,181,.14);border:2px solid {TEAL}}}.r h3{{color:{TEAL}}}.r li{{color:#fff}}</style>
+        <div class="main" style="top:170px"><h1 style="font-size:{d.get("fs",84)}px">{d["headline"]}</h1>
+        <div class="cmp"><div class="col l"><h3>{d["lh"]}</h3><ul>{left}</ul></div><div class="col r"><h3>{d["rh"]}</h3><ul>{right}</ul></div></div></div>{foot(d)}'''
     elif L=="poll":
         opts="".join(f'<div class="opt"><small>{k}</small><div>{v}</div></div>' for k,v in d["opts"])
         body=f'''<div class="light" style="position:absolute;inset:0"></div><div class="top"><img src="file://{HERE}/logo-white.png" style="filter:none;mix-blend-mode:normal;background:{FIELD};padding:8px 14px;border-radius:8px;height:62px"><div class="eyebrow" style="color:#0B7A70"><span style="display:none"></span>{d["eyebrow"]}</div></div>
