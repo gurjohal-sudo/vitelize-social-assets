@@ -1,0 +1,20 @@
+[
+ {"id":"ny02_dec21","layout":"photo","photo":"gym-13.jpg","eyebrow":"January plan","rail":2,"fs":104,
+  "headline":"Your January plan covers the floor. <em>What covers the rest?</em>",
+  "sub":"New members asking about metabolic health are getting answers online. Start that conversation in your gym."},
+ {"id":"ny03_dec23","layout":"steps","eyebrow":"How it works","rail":3,"fs":96,"headline":"Partnering, in <em>four steps</em>",
+  "steps":[["01","Apply online",""],["02","15-minute call","With our partnership team"],["03","Partner page goes live","After approval"],["04","Launch kit","Front desk one-pager, member FAQ, email templates"]]},
+ {"id":"ny04_dec28","layout":"stat","eyebrow":"Countdown","rail":4,"big":"4 days","nfs":250,"fs":76,
+  "headline":"until the <em>January rush.</em>","sub":"Set up this week and offer a metabolic health program from your first day of new sign-ups."},
+ {"id":"ny05_dec30","layout":"stat","eyebrow":"Partner economics","rail":5,"big":"50%","nfs":330,"fs":76,
+  "headline":"of net profit goes <em>to your gym.</em>","sub":"No inventory. No clinical staff to hire. Your trainers keep training.",
+  "fine":"Some states use an alternative structure set out in the partner agreement. Clinical services are provided by licensed clinicians where clinically appropriate."},
+ {"id":"ny06_jan02","layout":"photo","photo":"studio-23.jpg","eyebrow":"Week one","rail":6,"fs":108,
+  "headline":"The rush is here. Your front desk <em>has an answer.</em>",
+  "sub":"When a new member asks about metabolic health, your staff knows where to send them."},
+ {"id":"ny07_jan07","layout":"portrait","img":"people/team-craig.jpg","pos":"center 18%","eyebrow":"Clinical oversight","rail":7,"fs":84,
+  "name":"Dr. Micah Craig, MD &middot; Medical Director","headline":"Who oversees <em>the care?</em>",
+  "sub":"Licensed providers handle prescribing, pharmacy and delivery. A deliberately limited formulary, with no gray-market products."},
+ {"id":"ny09_jan15","layout":"stat","eyebrow":"Partner network","rail":9,"big":"17","nfs":340,"fs":76,
+  "headline":"gyms across <em>seven states.</em>","sub":"January is the month to add a new revenue line."}
+]

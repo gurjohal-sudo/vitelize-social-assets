@@ -21,6 +21,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 FPS = 30
 W, H = 1080, 1920
 DISCLOSURE = {
+    "partner": "Clinical services are provided by licensed clinicians only where clinically appropriate. Available in eligible U.S. states.",
     "peptide": "Individually prescribed by licensed clinicians only where clinically appropriate. Lawfully compounded. No gray-market peptides. Available in eligible U.S. states.",
     "glp1": "All therapy is prescribed by licensed clinicians only where clinically appropriate. Available in eligible U.S. states.",
     "both": "All therapy is individually prescribed by licensed clinicians only where clinically appropriate. Lawfully compounded. No gray-market peptides. Available in eligible U.S. states.",
@@ -79,6 +80,12 @@ def build(spec):
             body.append(el(html.escape(s["value"]), a + 0.1, b, f"font-family:Montserrat;font-weight:800;font-size:260px;line-height:1;letter-spacing:-6px;color:{ORANGE}"))
             body.append(el(html.escape(s["label"]), a + 0.6, b, f"font-family:Montserrat;font-weight:700;font-size:52px;line-height:1.2;color:#FFFFFF"))
             body.append(el(html.escape(s.get("source", "")), a + 1.0, b, "font-family:'Noto Sans';font-size:26px;line-height:1.4;color:#C4CDCC"))
+        elif s["type"] == "cta" and s.get("variant") == "newyear":
+            body.append(el(f'YOU KEEP THE FLOOR.<br><span style="color:{ORANGE}">WE CARRY THE MEDICINE.</span>', a + 0.1, b + 99,
+                           "font-family:Montserrat;font-weight:700;font-size:34px;letter-spacing:5px;line-height:1.5;color:#FFFFFF"))
+            body.append(el("Be ready for the January rush", a + 0.45, b + 99, "font-family:Montserrat;font-weight:800;font-size:84px;line-height:1.05;letter-spacing:-1px;color:#FFFFFF"))
+            body.append(el("Comment PARTNER for the partner overview", a + 0.8, b + 99, "font-family:Montserrat;font-weight:600;font-size:44px;line-height:1.3;color:#5CC7BB"))
+            body.append(el(DISCLOSURE[spec.get("program", "partner")], a + 1.1, b + 99, "font-family:'Noto Sans';font-size:26px;line-height:1.5;color:#B9C3C2;border-top:1px solid #3A4140;padding-top:28px"))
         elif s["type"] == "cta" and s.get("variant") == "webinar":
             body.append(el(f'YOU KEEP THE FLOOR.<br><span style="color:{ORANGE}">WE CARRY THE MEDICINE.</span>', a + 0.1, b + 99,
                            "font-family:Montserrat;font-weight:700;font-size:34px;letter-spacing:5px;line-height:1.5;color:#FFFFFF"))

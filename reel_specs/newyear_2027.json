@@ -1,0 +1,15 @@
+[
+ {"id":"ny01_dec18","program":"partner","music":false,"photo_tags":["gym","strength","coaching"],
+  "scenes":[
+   {"type":"hook","eyebrow":"JANUARY","headline":"Your biggest sign-up month is [[two weeks away.]]","hold":3.5},
+   {"type":"stat","value":"12%","label":"of a year's new member activations land in the first two weeks of January","source":"Source: IHRSA","hold":4.5},
+   {"type":"hook","eyebrow":"BY JUNE","headline":"About half of new members [[are gone.]]","hold":3.5},
+   {"type":"list","title":"Give January joiners more:","items":["A physician-led metabolic health program","Your trainers, your floor","A new revenue line for your gym"],"mark":"check","hold":5.5},
+   {"type":"cta","variant":"newyear","hold":5.0}]},
+ {"id":"ny08_jan12","program":"partner","music":false,"photo_tags":["gym","coaching","training"],
+  "scenes":[
+   {"type":"hook","eyebrow":"THE FEBRUARY DROP-OFF","headline":"January joiners [[start leaving]] in weeks.","hold":3.5},
+   {"type":"stat","value":"14%","label":"of January joiners are gone by the end of February","source":"Source: IHRSA","hold":4.5},
+   {"type":"list","title":"A metabolic health goal comes with:","items":["A clinician overseeing the care","A trainer on your floor","One more reason to keep showing up"],"mark":"check","hold":5.5},
+   {"type":"cta","variant":"newyear","hold":5.0}]}
+]
