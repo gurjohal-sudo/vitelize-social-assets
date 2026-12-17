@@ -1,0 +1,49 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body{background:#fff}
+.hdr{position:absolute;top:0;left:0;right:0;height:330px;background:#F5F5F7;border-bottom:1px solid #ddd;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:28px}
+.av{width:120px;height:120px;border-radius:50%;background:#B9C2C8;color:#fff;font-family:N;font-size:54px;display:flex;align-items:center;justify-content:center}
+.nm{font-family:N;font-size:30px;color:#111;margin-top:12px}
+.hook{position:absolute;left:60px;right:60px;top:330px;background:#111;color:#fff;font-weight:800;font-size:56px;line-height:1.15;padding:28px 34px;border-radius:22px;text-align:center}
+.thread{position:absolute;left:40px;right:40px;top:540px;font-family:N}
+.m{max-width:760px;font-size:44px;line-height:1.3;padding:24px 34px;border-radius:44px;margin:14px 0;opacity:0;transform:translateY(30px) scale(.96)}
+.in{background:#E9E9EB;color:#111;border-bottom-left-radius:12px}
+.out{background:#0A84FF;color:#fff;margin-left:auto;border-bottom-right-radius:12px}
+.typing{width:150px;height:90px;background:#0A84FF;border-radius:44px;margin-left:auto;display:flex;gap:14px;align-items:center;justify-content:center;opacity:0}
+.typing i{width:20px;height:20px;border-radius:50%;background:#fff;opacity:.5}
+.read{font-family:N;font-size:26px;color:#8E8E93;text-align:right;opacity:0}
+.ov{position:absolute;inset:0;background:#0C3A36;color:#fff;display:flex;align-items:center;padding:0 90px;opacity:0}
+.ov h2{font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-.035em}
+.ov em{font-style:normal;color:#4FC3B5}
+.tag{position:absolute;right:60px;bottom:330px;font-family:N;font-size:24px;color:#8E8E93}
+</style></head><body>
+<div class="hdr"><div class="av">J</div><div class="nm">Jess (new member)</div></div>
+<div class="hook" id="hook">POV: it's January 3rd and your newest member texts you</div>
+<div class="thread">
+<div class="m in" data-t="0.6">hey! just signed up, so pumped for this year</div>
+<div class="m out" data-t="1.9">Welcome! See you tomorrow</div>
+<div class="m in" data-t="3.2">quick question</div>
+<div class="m in" data-t="3.9">do you guys have anything for metabolic health? like with an actual doctor?</div>
+<div class="typing" id="ty"><i></i><i></i><i></i></div>
+<div class="m out" data-t="7.0">Not really, sorry!</div>
+<div class="m in" data-t="8.3">all good, I'll find something online</div>
+<div class="read" id="rd">Read 9:41 AM</div>
+</div>
+<div class="tag">Dramatization</div>
+<div class="ov" id="o1"><h2>Every January, that text sends a member <em>somewheresomewhere else.</em></h2>nbsp;else.</em></h2></div>
+<div class="ov" id="o2"><h2>Vitelize partner gyms have a <em>better answer.</em></h2></div>
+<div class="end" id="end"><img class="logo" src="../../tools/logo-white.png"><div class="k">January starts in days</div><h2>Have the answer before they ask.</h2><div class="cta">Comment PARTNER</div>
+<div class="d">Physician-led metabolic health program for gyms. Clinical services are provided by licensed clinicians only where clinically appropriate. Available in eligible U.S. states. Dramatization.</div></div>
+<script>
+const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), ms=[...document.querySelectorAll('.m')];
+function seek(t){
+ ms.forEach(m=>{const k=E((t-+m.dataset.t)/.25);m.style.opacity=k;m.style.transform=`translateY(${30*(1-k)}px) scale(${.96+.04*k})`});
+ const ty=document.getElementById('ty'); ty.style.display=(t>=7.0)?'none':'flex'; ty.style.opacity=(t>5.5&&t<7)?1:0;
+ [...ty.children].forEach((d,i)=>d.style.opacity=.35+.65*Math.max(0,Math.sin((t*6)-i*.9)));
+ document.getElementById('rd').style.opacity=E((t-9.2)/.3);
+ document.getElementById('hook').style.opacity=t<2.6?1:Math.max(0,1-(t-2.6)/.3);
+ const o1=document.getElementById('o1'),o2=document.getElementById('o2'),en=document.getElementById('end');
+ o1.style.opacity=E((t-10.2)/.25)*(t<13?1:0); o1.style.transform=`translateY(${60*(1-E((t-10.2)/.3))}px)`;
+ o2.style.opacity=t>=13&&t<15.6?E((t-13)/.25):0;
+ en.style.opacity=E((t-15.6)/.3);
+}
+</script></body></html>

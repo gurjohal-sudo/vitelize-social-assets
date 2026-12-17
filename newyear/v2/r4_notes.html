@@ -1,0 +1,34 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body{background:#FFFDF5;font-family:N}
+.bar{position:absolute;top:0;left:0;right:0;height:250px;background:#FFFDF5}
+.h{position:absolute;left:80px;right:80px;top:300px;font-family:J;font-weight:800;font-size:76px;color:#111;line-height:1.05}
+.dt{position:absolute;left:80px;top:500px;font-size:30px;color:#9A8F6A}
+.l{position:absolute;left:80px;right:80px;top:590px}
+.i{display:flex;gap:30px;align-items:center;font-size:50px;color:#222;padding:26px 0;border-bottom:1px solid #EEE7CF;opacity:0}
+.i span{width:64px;height:64px;border-radius:50%;border:4px solid #C9B458;flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-size:40px;font-family:J;font-weight:800}
+.i.done span{background:#E3B505;border-color:#E3B505}
+.i.done div{color:#A49C85;text-decoration:line-through}
+.last div{font-weight:500;color:#111}
+.cur{display:inline-block;width:4px;height:54px;background:#E3B505;vertical-align:middle;margin-left:6px}
+.big{position:absolute;left:80px;right:80px;top:1420px;font-family:J;font-weight:800;font-size:60px;line-height:1.1;color:#111;opacity:0}
+.big em{font-style:normal;color:#F16422}
+</style></head><body>
+<div class="h">January checklist<br>(gym owner edition)</div><div class="dt">December 28 at 6:02 AM</div>
+<div class="l">
+<div class="i" data-a="0.4" data-d="1.3"><span>&#10003;</span><div>Add a second 6 am class</div></div>
+<div class="i" data-a="0.6" data-d="2.0"><span>&#10003;</span><div>Restock towels and wipes</div></div>
+<div class="i" data-a="0.8" data-d="2.7"><span>&#10003;</span><div>New member orientation</div></div>
+<div class="i" data-a="1.0" data-d="3.4"><span>&#10003;</span><div>Staff schedule for the rush</div></div>
+<div class="i last" data-a="1.2" data-d="99"><span></span><div>An answer when members ask about metabolic health<i class="cur" id="cur"></i></div></div>
+</div>
+<div class="big" id="big">Four days left to check <em>the last one.</em></div>
+<div class="end" id="end"><img class="logo" src="../../tools/logo-white.png"><div class="k">Vitelize partner gyms</div><h2>Check it off before January 1.</h2><div class="cta">Comment PARTNER</div>
+<div class="d">Physician-led metabolic health program for gyms. Clinical services are provided by licensed clinicians only where clinically appropriate. Available in eligible U.S. states.</div></div>
+<script>
+const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+function seek(t){
+ document.querySelectorAll('.i').forEach(i=>{i.style.opacity=E((t-+i.dataset.a)/.3); i.classList.toggle('done',t>=+i.dataset.d)});
+ document.getElementById('cur').style.opacity=(Math.floor(t*2)%2)?0:1;
+ document.getElementById('big').style.opacity=E((t-5)/.3);
+ document.getElementById('end').style.opacity=E((t-8.6)/.3);
+}</script></body></html>

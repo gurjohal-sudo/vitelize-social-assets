@@ -5,9 +5,9 @@ HERE=pathlib.Path(__file__).parent.resolve()
 PH=HERE/'photos'
 TEAL="#4FC3B5"; FIELD="#0C3A36"; INK="#0B1F1D"
 CSS=f"""
-@font-face{{font-family:J;font-weight:500;src:url(file://{HERE}/fonts/plus-jakarta-sans-latin-500-normal.woff2)}}
-@font-face{{font-family:J;font-weight:700;src:url(file://{HERE}/fonts/plus-jakarta-sans-latin-700-normal.woff2)}}
-@font-face{{font-family:J;font-weight:800;src:url(file://{HERE}/fonts/plus-jakarta-sans-latin-800-normal.woff2)}}
+@font-face{{font-family:J;font-weight:500;src:url(file://{HERE}/fonts_jakarta/plus-jakarta-sans-latin-500-normal.woff2)}}
+@font-face{{font-family:J;font-weight:700;src:url(file://{HERE}/fonts_jakarta/plus-jakarta-sans-latin-700-normal.woff2)}}
+@font-face{{font-family:J;font-weight:800;src:url(file://{HERE}/fonts_jakarta/plus-jakarta-sans-latin-800-normal.woff2)}}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{width:1080px;height:1350px;overflow:hidden}}
 body{{font-family:J,sans-serif;color:#fff;background:{FIELD};position:relative}}

@@ -1,0 +1,23 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+.f{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 80px;opacity:0}
+.f h1{font-weight:800;font-size:210px;line-height:.92;letter-spacing:-.05em}
+.f p{font-weight:700;font-size:50px;line-height:1.2;margin-top:34px}
+.k1{background:#111;color:#fff}.k2{background:#F16422;color:#111}.k3{background:#0C3A36;color:#fff}.k4{background:#fff;color:#111}
+.src{font-family:N;font-size:28px;opacity:.6;margin-top:20px}
+</style></head><body>
+<div class="f k1" data-a="0" data-b="0.8"><h1>JAN 2.</h1></div>
+<div class="f k2" data-a="0.8" data-b="1.6"><h1>PACKED.</h1></div>
+<div class="f k1" data-a="1.6" data-b="2.4"><h1>JAN 15.</h1></div>
+<div class="f k4" data-a="2.4" data-b="3.2"><h1>STILL BUSY.</h1></div>
+<div class="f k1" data-a="3.2" data-b="4.0"><h1>FEB 1.</h1></div>
+<div class="f k2" data-a="4.0" data-b="5.6"><h1>WHERE'D EVERYONE GO?</h1></div>
+<div class="f k3" data-a="5.6" data-b="9.4"><h1 style="color:#4FC3B5;font-size:300px">14%</h1><p>of January joiners are gone by the end of February.</p><div class="src">Source: IHRSA</div></div>
+<div class="f k4" data-a="9.4" data-b="12.2"><h1 style="font-size:150px">Give them a reason to <span style="color:#F16422">stay.</span></h1></div>
+<div class="end" id="end"><img class="logo" src="../../tools/logo-white.png"><div class="k">Vitelize partner gyms</div><h2>Metabolic health, on your floor.</h2><div class="cta">Comment PARTNER</div>
+<div class="d">Physician-led metabolic health program for gyms. Clinical services are provided by licensed clinicians only where clinically appropriate. Available in eligible U.S. states.</div></div>
+<script>
+function seek(t){
+ document.querySelectorAll('.f').forEach(f=>{const a=+f.dataset.a,b=+f.dataset.b,on=t>=a&&t<b;f.style.opacity=on?1:0;
+  const k=Math.min(1,(t-a)/.18); f.querySelector('h1').style.transform=on?`scale(${1.08-.08*k})`:'none'});
+ document.getElementById('end').style.opacity=t>=12.2?1:0;
+}</script></body></html>
