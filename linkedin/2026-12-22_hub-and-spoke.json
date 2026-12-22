@@ -1,0 +1,82 @@
+[
+ {
+  "type": "cover",
+  "eyebrow": "BRIEFING FOR MULTI-SITE OPERATORS",
+  "headline": "One medical team. [[Every location.]]",
+  "body": "How a hub-and-spoke model brings physician-supervised GLP&#8209;1 care to every site you run.",
+  "photo": "gym-18.jpg"
+ },
+ {
+  "type": "point",
+  "headline": "Obesity specialists are [[scarce.]]",
+  "body": "In 2019, U.S. counties had a median of 5 obesity medicine diplomates per 100,000 people living with obesity.",
+  "source": "Pollack et al., Int J Obes 2022"
+ },
+ {
+  "type": "point",
+  "headline": "Few clinics can [[cover demand.]]",
+  "body": "An estimated 1.7% of facilities could deliver the recommended number of visits to every patient with obesity assigned to them.",
+  "source": "Pollack et al., Int J Obes 2022"
+ },
+ {
+  "type": "point",
+  "headline": "The hub: [[one clinical standard.]]",
+  "body": "Licensed clinicians handle prescribing, labs and monitoring for every partner location, under one set of protocols set by our Medical Director."
+ },
+ {
+  "type": "point",
+  "headline": "The spoke: [[your gym floor.]]",
+  "body": "Patients train with your coaches once or twice a week toward 150 minutes a week, supplemented by our online sessions and material."
+ },
+ {
+  "type": "point",
+  "headline": "Supervision [[builds strength.]]",
+  "body": "In a meta-analysis of 11 studies in adults 65 and over, supervised training improved muscle strength and power more than unsupervised programs.",
+  "source": "Lacroix et al., Sports Med 2017"
+ },
+ {
+  "type": "point",
+  "headline": "How much [[supervision?]]",
+  "body": "The same review recommends supervising two of every three weekly sessions of balance and resistance training in older adults.",
+  "source": "Lacroix et al., Sports Med 2017"
+ },
+ {
+  "type": "person",
+  "eyebrow": "THE HUB, IN PERSON",
+  "name": "Dr. Micah Craig",
+  "role": "MD, Medical Director, board certified in Internal Medicine, Master's in Biochemistry",
+  "points": [
+   "Sets prescribing standards for every partner location",
+   "Owns the lab schedule and monitoring protocols"
+  ],
+  "photo": "team-craig.jpg"
+ },
+ {
+  "type": "bullets",
+  "headline": "What each site [[doesn't carry.]]",
+  "items": [
+   "No capital outlay and no clinical hires",
+   "Your gym keeps 100% of training fees",
+   "Funded marketing for each location",
+   "MD consults and metabolic panels handled centrally",
+   "Same protocols at every site you open"
+  ]
+ },
+ {
+  "type": "recap",
+  "items": [
+   "Obesity specialists are thin on the ground.",
+   "Few clinics can meet recommended visit volume.",
+   "A central clinical team sets one standard.",
+   "Gyms deliver the supervised training.",
+   "Supervised training beat unsupervised on strength."
+  ]
+ },
+ {
+  "type": "cta",
+  "headline": "Running [[more than one site?]]",
+  "body": "Book a 15-minute partner call:<br><b>vitelizehealth.com/partners/glp1-training</b>",
+  "note": "Studios and clinics can also ask us about our physician&#8209;set Peptide Program.",
+  "sources": "Sources: Pollack et al., Int J Obes 2022;46:669-675. Lacroix et al., Sports Med 2017;47:2341-2361. All therapy is prescribed by licensed clinicians only where clinically appropriate. Available in eligible U.S. states."
+ }
+]
