@@ -1,0 +1,28 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body{background:#000;color:#fff}
+.ph{position:absolute;inset:0;background:url(../../tools/photos/gym-13.jpg) center/cover;transform-origin:50% 55%}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.25) 40%,rgba(0,0,0,.65) 100%)}
+.k{position:absolute;left:0;right:0;top:310px;text-align:center;font-weight:700;font-size:30px;letter-spacing:.2em;color:#4FC3B5;text-transform:uppercase}
+.cap{position:absolute;left:110px;right:110px;top:640px;font-weight:700;font-size:62px;line-height:1.16;letter-spacing:-.02em;opacity:0;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.cap b{color:#F16422;font-weight:800}
+.tg{position:absolute;left:110px;right:110px;top:1180px;font-weight:800;font-size:64px;line-height:1.1;letter-spacing:-.02em;opacity:0}
+.tg span{display:inline-block;background:#F16422;color:#fff;padding:10px 26px;border-radius:16px}
+.tag{position:absolute;left:0;right:0;top:1460px;text-align:center;font-family:N;font-size:24px;color:rgba(255,255,255,.6)}
+</style></head><body>
+<div class="ph" id="ph"></div><div class="sh"></div>
+<div class="k">Tag the desk, no. 1</div>
+<div class="cap" id="cap">The member who asks about <b>metabolic health</b> at 6:02 am, between the spin class and your first coffee.</div>
+<div class="tg" id="tg"><span>Tag the owner who has this member.</span></div>
+<div class="tag">Illustrative scenario. Not a real member.</div>
+<div class="end" id="end"><img class="logo" src="../../tools/logo-white.png"><div class="k2" style="font-weight:700;font-size:34px;letter-spacing:.18em;color:#4FC3B5;text-transform:uppercase">Vitelize partner gyms</div><h2>Partner gyms have an answer for 6:02 am.</h2><div class="sc" style="font-family:N;font-size:36px;color:rgba(255,255,255,.85);margin-bottom:34px">Comment PARTNER for the partner overview.</div><div class="cta">Comment PARTNER</div>
+<div class="d">Physician-led metabolic health program for gyms. Clinical services are provided by licensed clinicians only where clinically appropriate. Available in eligible U.S. states.</div></div>
+<script>
+const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+function seek(t){
+ document.getElementById('ph').style.transform=`scale(${1.04+0.1*Math.min(1,t/10)})`;
+ const live=t<8.4;
+ document.getElementById('cap').style.opacity=live?E((t-.8)/.6):0;
+ document.getElementById('tg').style.opacity=live?E((t-4.2)/.4):0;
+ document.querySelector('.k').style.opacity=live?1:0;document.querySelector('.tag').style.opacity=live?1:0;
+ document.getElementById('end').style.opacity=E((t-8.4)/.3);
+}</script></body></html>
